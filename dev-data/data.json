@@ -1,0 +1,57 @@
+[
+  {
+    "id": 0,
+    "productName": "Blend Coffee",
+    "image": "☕️",
+    "from": "Colombia",
+    "nutrients": "Aroma, Balanced Roast",
+    "quantity": "500 g",
+    "price": "8.50",
+    "organic": true,
+    "description": "A medium roast with notes of cocoa and citrus. Smooth body, clean finish, and a comforting aroma that works well for espresso or filter brews."
+  },
+  {
+    "id": 1,
+    "productName": "Citrus Sparkling Water",
+    "image": "🥤",
+    "from": "Italy",
+    "nutrients": "Zero Sugar, Natural Flavors",
+    "quantity": "6 x 330 ml",
+    "price": "4.20",
+    "organic": false,
+    "description": "Lightly sparkling water with a crisp citrus finish. Great as a refresher on its own or as a mixer for mocktails."
+  },
+  {
+    "id": 2,
+    "productName": "Dark Chocolate",
+    "image": "🍫",
+    "from": "Belgium",
+    "nutrients": "70% Cocoa, Vanilla",
+    "quantity": "100 g",
+    "price": "3.80",
+    "organic": true,
+    "description": "Rich, bittersweet chocolate with a smooth melt and a balanced cocoa profile. Ideal for pairing with coffee or tea."
+  },
+  {
+    "id": 3,
+    "productName": "Cedarwood Candle",
+    "image": "🕯️",
+    "from": "USA",
+    "nutrients": "Soy Wax, Cedarwood",
+    "quantity": "200 g",
+    "price": "12.00",
+    "organic": true,
+    "description": "A warm, woodsy candle with a slow, clean burn. Hand-poured with soy wax for a cozy evening vibe."
+  },
+  {
+    "id": 4,
+    "productName": "Trail Pack Granola",
+    "image": "🥣",
+    "from": "Canada",
+    "nutrients": "Oats, Nuts, Honey",
+    "quantity": "400 g",
+    "price": "6.10",
+    "organic": false,
+    "description": "Crunchy granola with toasted oats, nuts, and a touch of honey. Great for quick breakfasts or hiking snacks."
+  }
+]
